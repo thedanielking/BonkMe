@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+ 
+}
+
+
+
+.bgcontainer{
+  background: radial-gradient(circle,#ffd900, 50%, #ff9900)
+}
+
+.cardcontainer{
+  background-color: color-mix(in oklab, #07040062 85%, transparent);
+}
+
+
+
